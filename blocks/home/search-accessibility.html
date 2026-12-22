@@ -1,0 +1,15 @@
+<script>
+(function () {
+  function labelSearch() {
+    var field = document.querySelector('#rec7146649901 input.t838__input');
+    if (field && !field.hasAttribute('aria-label') && !field.hasAttribute('aria-labelledby')) {
+      field.setAttribute('aria-label', 'Поиск по материалам');
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', labelSearch, { once: true });
+  } else {
+    labelSearch();
+  }
+})();
+</script>
